@@ -16,7 +16,7 @@ SEED, SIZE, BATCH = 42, (64, 64), 64
 tf.keras.utils.set_random_seed(SEED)
 
 # The folder that CONTAINS the patient folders (10255, 10256, ...)
-DATA_DIR = r"path/to/dataset"
+DATA_DIR = r"C:\Chandan Files\Breast cancer photos"
 MAX_PATIENTS = 40
 root = Path(DATA_DIR)
 
